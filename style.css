@@ -1,0 +1,614 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(255, 253, 245, 0.45),
+            rgba(255, 249, 220, 0.45)),
+        background-image: url("snoopy-bg.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #333333;
+
+    padding: 25px 15px;
+}
+
+
+.app {
+    width: 100%;
+    max-width: 620px;
+
+    margin: auto;
+}
+
+
+/* HEADER */
+
+header {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.heart {
+    font-size: 45px;
+
+    animation: heartbeat 1.5s infinite;
+}
+        .made-by {
+            color: #77715c;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+    
+        .made-by span {
+            color: #ff2b2bea;
+            font-weight: bold;
+        }
+
+header h1 {
+    color: #db2777;
+
+    font-size: 34px;
+
+    margin-top: 5px;
+}
+
+header p {
+    color: #71717a;
+
+    margin-top: 8px;
+}
+
+
+/* CARD */
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(219, 39, 119, 0.08);
+
+    border: 1px solid #ffe4ec;
+}
+
+
+/* SETUP */
+
+.setup-card h2 {
+    color: #be185d;
+
+    margin-bottom: 20px;
+}
+
+
+label {
+    display: block;
+
+    margin-top: 16px;
+    margin-bottom: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #52525b;
+}
+
+
+input {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 2px solid #f1f5f9;
+
+    border-radius: 13px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    background: #fff;
+
+    transition: 0.2s;
+}
+
+
+input:focus {
+    border-color: #f9a8d4;
+
+    box-shadow:
+        0 0 0 4px rgba(249, 168, 212, 0.15);
+}
+
+
+/* MONEY INPUT */
+
+.money-input,
+.add-input {
+    display: flex;
+
+    align-items: center;
+
+    background: white;
+
+    border: 2px solid #f1f5f9;
+
+    border-radius: 13px;
+
+    overflow: hidden;
+}
+
+
+.money-input span,
+.add-input span {
+    padding-left: 15px;
+
+    font-weight: bold;
+
+    color: #db2777;
+}
+
+
+.money-input input,
+.add-input input {
+    border: none;
+
+    box-shadow: none;
+}
+
+
+/* BUTTON */
+
+button {
+    width: 100%;
+
+    border: none;
+
+    border-radius: 13px;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    background:
+        linear-gradient(135deg,
+            #ec4899,
+            #db2777);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    box-shadow:
+        0 8px 20px rgba(219, 39, 119, 0.2);
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(219, 39, 119, 0.25);
+}
+
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+/* TRACKER */
+
+.tracker-card {
+    display: none;
+}
+
+
+.welcome {
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+
+.welcome p:first-child {
+    color: #db2777;
+
+    font-size: 17px;
+}
+
+
+.welcome h2 {
+    margin-top: 7px;
+
+    color: #18181b;
+
+    font-size: 25px;
+}
+
+
+.deadline {
+    margin-top: 8px;
+
+    font-size: 14px;
+
+    color: #71717a;
+}
+
+
+/* BALANCE */
+
+.balance-box {
+    text-align: center;
+
+    background:
+        linear-gradient(135deg,
+            #fff1f6,
+            #f0fdf4);
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    margin-bottom: 22px;
+}
+
+
+.balance-box p:first-child {
+    color: #71717a;
+
+    font-size: 14px;
+}
+
+
+.balance-box h2 {
+    color: #be185d;
+
+    font-size: 38px;
+
+    margin: 5px 0;
+}
+
+
+.balance-box p:last-child {
+    color: #71717a;
+}
+
+
+/* PROGRESS */
+
+.progress-info {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+}
+
+
+.progress-info strong {
+    color: #db2777;
+}
+
+
+.progress-container {
+    width: 100%;
+
+    height: 18px;
+
+    background: #fce7f3;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.progress-bar {
+    height: 100%;
+
+    width: 0%;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(90deg,
+            #f9a8d4,
+            #ec4899,
+            #db2777);
+
+    transition:
+        width 0.7s ease;
+}
+
+
+/* REMAINING */
+
+.remaining {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 16px;
+
+    margin-top: 20px;
+
+    background: #f0fdf4;
+
+    border-radius: 14px;
+
+    color: #166534;
+}
+
+
+.remaining strong {
+    font-size: 18px;
+}
+
+
+/* STATUS */
+
+.status {
+    text-align: center;
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border-radius: 14px;
+
+    background: #fff1f6;
+
+    color: #be185d;
+
+    font-weight: 600;
+}
+
+
+/* ADD SAVINGS */
+
+.add-section {
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #f4f4f5;
+}
+
+
+.add-section h3 {
+    color: #52525b;
+
+    margin-bottom: 12px;
+}
+
+
+.add-input {
+    margin-top: 10px;
+}
+
+
+/* HISTORY */
+
+.history {
+    margin-top: 30px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #f4f4f5;
+}
+
+
+.history-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 12px;
+}
+
+
+.history-header h3 {
+    color: #52525b;
+}
+
+
+.history-header span {
+    font-size: 12px;
+
+    color: #a1a1aa;
+}
+
+
+.history-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #fafafa;
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    margin-bottom: 8px;
+}
+
+
+.history-left {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.history-amount {
+    font-weight: bold;
+
+    color: #16a34a;
+}
+
+
+.history-date {
+    font-size: 12px;
+
+    color: #a1a1aa;
+}
+
+
+.delete-button {
+    width: auto;
+
+    margin: 0;
+
+    padding: 7px 10px;
+
+    font-size: 12px;
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+    box-shadow: none;
+}
+
+
+.delete-button:hover {
+    background: #fecaca;
+
+    color: #b91c1c;
+}
+
+
+.empty {
+    text-align: center;
+
+    color: #a1a1aa;
+
+    font-size: 14px;
+
+    padding: 15px;
+}
+
+
+/* RESET */
+
+.reset-button {
+    background: transparent;
+
+    color: #a1a1aa;
+
+    border: 1px solid #e4e4e7;
+
+    box-shadow: none;
+
+    font-size: 13px;
+}
+
+
+.reset-button:hover {
+    background: #fafafa;
+
+    color: #dc2626;
+
+    transform: none;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+
+    color: #a1a1aa;
+
+    font-size: 12px;
+
+    padding: 5px 0 20px;
+}
+
+
+/* ANIMATION */
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.12);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.08);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .balance-box h2 {
+        font-size: 32px;
+    }
+
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Savings Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header>
+            <div class="heart">💗</div>
+
+            <h1>My Savings Tracker</h1>
+
+            <p class="made-by">
+                © 2026 made by your
+                <span>wife</span>
+            </p>
+        </header>
+
+
+        <!-- Setup Card -->
+        <section class="card setup-card" id="setupCard">
+
+            <h2>Start Your Savings</h2>
+
+            <label for="name">
+                Your Name
+            </label>
+
+            <input type="text" id="name" placeholder="e.g. Mako">
+
+
+            <label for="purpose">
+                What are you saving for?
+            </label>
+
+            <input type="text" id="purpose" placeholder="e.g. New Phone 📱">
+
+
+            <label for="goal">
+                Savings Goal
+            </label>
+
+            <div class="money-input">
+                <span>₱</span>
+
+                <input type="number" id="goal" placeholder="20,000" min="1">
+            </div>
+
+
+            <label for="deadline">
+                Target Date
+            </label>
+
+            <input type="date" id="deadline">
+
+
+            <button onclick="startTracker()">
+                Start Saving 💗
+            </button>
+
+        </section>
+
+
+        <!-- Main Tracker -->
+        <section class="card tracker-card" id="trackerCard">
+
+            <div class="welcome">
+
+                <p>Hello, <strong id="displayName"></strong>! 💗</p>
+
+                <h2 id="displayPurpose">
+                    Your Goal
+                </h2>
+
+                <p class="deadline">
+                    Target date:
+                    <strong id="displayDeadline"></strong>
+                </p>
+
+            </div>
+
+
+            <!-- Main Balance -->
+            <div class="balance-box">
+
+                <p>You've saved</p>
+
+                <h2>
+                    ₱<span id="displayBalance">0.00</span>
+                </h2>
+
+                <p>
+                    of ₱<span id="displayGoal">0.00</span>
+                </p>
+
+            </div>
+
+
+            <!-- Progress -->
+            <div class="progress-section">
+
+                <div class="progress-info">
+
+                    <span>Progress</span>
+
+                    <strong>
+                        <span id="displayProgress">0</span>%
+                    </strong>
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div class="progress-bar" id="progressBar"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Remaining -->
+            <div class="remaining">
+
+                <span>⛁ $ˎˊ˗ Remaining</span>
+
+                <strong>
+                    ₱<span id="displayRemaining">0.00</span>
+                </strong>
+
+            </div>
+
+
+            <!-- Status -->
+            <div class="status" id="displayStatus">
+                Start saving and every coin will count! 💗
+            </div>
+
+
+            <!-- Add Savings -->
+            <div class="add-section">
+
+                <h3>💵 Add Savings</h3>
+
+                <div class="add-input">
+
+                    <span>₱</span>
+
+                    <input type="number" id="amount" placeholder="Enter amount" min="0.01" step="0.01">
+
+                </div>
+
+                <button onclick="addSavings()">
+                    Add Savings 💰
+                </button>
+
+            </div>
+
+
+            <!-- History -->
+            <div class="history">
+
+                <div class="history-header">
+
+                    <h3>🧾 Savings History</h3>
+
+                    <span id="savingCount">
+                        0 entries
+                    </span>
+
+                </div>
+
+                <div id="historyList">
+                    <p class="empty">
+                        No savings yet, baby
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Reset -->
+            <button class="reset-button" onclick="resetTracker()">
+                Reset Tracker
+            </button>
+
+        </section>
+
+
+        <footer>
+            Made with 💗 by Nayn
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
